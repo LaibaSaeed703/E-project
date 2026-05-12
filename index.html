@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nextag</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+    />
+    <!-- Link Swiper's CSS -->
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css/navfoot.css" />
+    <link rel="stylesheet" href="css/banner.css" />
+    <link rel="stylesheet" href="css/slider.css" />
+  </head>
+  <body>
+    <nav class="navbar" id="navbar">
+    </nav>
+    <div class="banner">
+      <div>
+        <p class="para">Your perfect purse awaits</p>
+        <h1 class="heading">NexTag</h1>
+      </div>
+      <div class="image">
+        <img src="IMAGES/main banner.png" alt="" class="merge" />
+      </div>
+    </div>
+    <div class="ribbon">
+      <div class="moveable">
+        <span>NexTag __ Where fashion meets function</span>
+        <span>NexTag __ Where fashion meets function</span>
+        <span>NexTag __ Where fashion meets function</span>
+        <span>NexTag __ Where fashion meets function</span>
+        <span>NexTag __ Where fashion meets function</span>
+        <span>NexTag __ Where fashion meets function</span>
+        <span>NexTAg __ Where fashion meets function</span>
+      </div>
+    </div>
+    <div class="cards">
+      <div class="card1">
+        <img src="IMAGES/card1.jpg" alt="" />
+        <a href="women.html"><button class="button">More</button></a>
+      </div>
+      <div class="card2">
+        <img src="IMAGES/card2.jpg" alt="" />
+        <a href="men.html"><button class="button">More</button></a>
+      </div>
+      <div class="card3">
+        <img src="IMAGES/card3 (2).jpg" alt="" />
+        <a href="women.html"><button class="button">More</button></a>
+      </div>
+      <div class="card4">
+        <img src="IMAGES/card4.jpg" alt="" />
+        <a href="men.html"><button class="button">More</button></a>
+      </div>
+    </div>
+    <div class="text">
+      <div class="carry-img">
+        <img src="IMAGES/girl.jpg" alt="" class="image2" />
+      </div>
+      <div class="carry-text">
+        <h2 class="heading2">Carry your style</h2>
+        <p class="para2">
+          NexTag delivers style with elegance and sophistication. The quality is
+          exceptional, and every product feels premium and thoughtfully crafted.
+          Designed with attention to detail, it’s the perfect choice for those
+          who value both modern fashion and lasting design.
+        </p>
+      </div>
+    </div>
+    <!-- Swiper -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="IMAGES/bag 21.jpg" alt="Bag 21"></div>
+            <div class="swiper-slide"><img src="IMAGES/bag 24.jpg" alt="Bag 24"></div>
+            <div class="swiper-slide"><img src="IMAGES/bag 17.jpg" alt="Bag 17"></div>
+            <div class="swiper-slide"><img src="IMAGES/bag 38.jpg" alt="Bag 38"></div>
+            <div class="swiper-slide"><img src="IMAGES/wallet 18.jpg" alt="Wallet 18"></div>
+            <div class="swiper-slide"><img src="IMAGES/bag 22.jpg" alt="Bag 22"></div>
+            <div class="swiper-slide"><img src="IMAGES/bag 30.jpg" alt="Bag 30"></div>
+            <div class="swiper-slide"><img src="IMAGES/wallet 2.jpg" alt="Wallet 2"></div>
+    </div>
+  </div>
+
+    <footer id="foot" class="footer"></footer>
+  </body>
+  <script src="js/navfoot.js"></script>
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      spaceBetween: 30,
+      centeredSlides: true,
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+    });
+  </script>
+</html>

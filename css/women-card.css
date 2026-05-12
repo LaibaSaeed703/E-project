@@ -1,0 +1,99 @@
+body {
+  background-color: var(--bg-color, #fafafa);
+  color: var(--text-color, #333333);
+  font-family: var(--font-primary, 'Inter', sans-serif);
+}
+
+#women_card {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 60px 5%;
+  margin-top: 20px;
+}
+
+#women_card .card {
+  background: var(--bg-secondary, #ffffff);
+  border: 1px solid var(--border-color, #eaeaea);
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+#women_card .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+  border-color: var(--accent-color, #d4a373);
+}
+
+#women_card .card img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: transform 0.5s ease;
+}
+
+#women_card .card:hover img {
+  transform: scale(1.05);
+}
+
+#women_card .card h2 {
+  font-family: var(--font-heading, 'Playfair Display', serif);
+  font-size: 20px;
+  color: var(--text-color, #333333);
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+#women_card .card h4 {
+  font-size: 14px;
+  color: var(--text-secondary, #666666);
+  text-align: center;
+  margin-bottom: 15px;
+  flex-grow: 1;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+#women_card .card p {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--accent-color, #d4a373);
+  margin-bottom: 20px;
+}
+
+#women_card .card button {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: 1px solid var(--accent-color, #d4a373);
+  background: transparent;
+  color: var(--accent-color, #d4a373);
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: var(--font-primary, 'Inter', sans-serif);
+}
+
+#women_card .card button:hover {
+  background: var(--accent-color, #d4a373);
+  color: #fff;
+}
+
+.page-header {
+  text-align: center;
+  margin-top: 40px;
+}
+.page-header h1 {
+  font-size: 40px;
+  color: var(--text-color, #333333);
+  font-family: var(--font-heading, 'Playfair Display', serif);
+}
